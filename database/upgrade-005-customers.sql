@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS customers (
+ id CHAR(32) PRIMARY KEY, code VARCHAR(80) NOT NULL UNIQUE, name VARCHAR(200) NOT NULL,
+ kind ENUM('company','person') NOT NULL, tax_code VARCHAR(80) NOT NULL,
+ contact_name VARCHAR(200) NOT NULL, phone VARCHAR(80) NOT NULL,
+ email VARCHAR(200) NOT NULL, address TEXT NOT NULL, note TEXT NOT NULL,
+ created_at DATETIME NOT NULL, updated_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

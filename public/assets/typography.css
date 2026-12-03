@@ -1,0 +1,31 @@
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/be-vietnam-pro-1.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/assets/fonts/be-vietnam-pro-2.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(/assets/fonts/be-vietnam-pro-3.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/assets/fonts/be-vietnam-pro-4.ttf) format('truetype');
+}
+
+:root,body,button,input,select,textarea{font-family:'Be Vietnam Pro',Arial,sans-serif}body{font-size:12px}h1{font-size:25px}.project-header h2{font-size:22px}.panel-head h2{font-size:14px}td{font-size:11px}.project-metrics strong{font-size:22px}.bank-hero strong{font-size:33px}nav button{font-size:11px}.project-timeline-tree h3{font-size:12px}.project-timeline-tree p{font-size:11px}@media(max-width:760px){body{font-size:11px}h1{font-size:21px}.project-header h2{font-size:17px}.panel-head h2{font-size:13px}.panel-head p,header p{font-size:10px}td{font-size:11px}td:first-child b{font-size:12px}.project-tabs button{font-size:10px}.project-metrics span{font-size:10px}.project-metrics strong{font-size:clamp(13px,4.2vw,18px)}.project-timeline-tree h3{font-size:11px}.project-timeline-tree p{font-size:10px}.bank-hero strong{font-size:25px}.bank-account h3{font-size:13px}.bank-account>strong{font-size:21px}nav button{font-size:8px}input,select,textarea,.toolbar input,.toolbar select{font-size:14px}}
+@media(max-width:760px){input,select,textarea,#fields input,#fields select,#fields textarea,.toolbar input,.toolbar select,.bank-filters input,.bank-filters select{font-size:16px}}

@@ -1,0 +1,12 @@
+app/config.php
+*.log
+*.zip
+
+# Local secrets and runtime files
+app/config.php
+app/config.local.php
+.env
+.env.*
+/uploads/
+/storage/
+
