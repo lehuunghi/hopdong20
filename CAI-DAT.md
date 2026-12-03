@@ -1,6 +1,6 @@
 # TN20 — PHP 8.4 + MySQL trên cPanel + Cloudflare R2
 
-Phiên bản mới thay thế Worker/D1 bằng PHP và MySQL. Không cần Node.js, Composer hoặc Cloudflare Access trên hosting. Chưa triển khai lên 20.ap.vn; không kèm mật khẩu, database hoặc khóa R2 thật. Email đã cố định khi cài đặt: `info@nghi.org` quản trị; `1@nghi.org` và `2@nghi.org` chỉ xem.
+Phiên bản mới thay thế Worker/D1 bằng PHP và MySQL. Không cần Node.js, Composer hoặc Cloudflare Access trên hosting. Bản đang triển khai tại hopdong.20.com.vn; repository không chứa mật khẩu database hoặc khóa R2 thật. Email đã cố định khi cài đặt: `info@nghi.org` quản trị; `1@nghi.org` và `2@nghi.org` chỉ xem.
 
 ## Yêu cầu hosting
 
@@ -23,7 +23,7 @@ Trong File Manager giải nén thư mục `tn20-cpanel` vào thư mục riêng c
   public/        thư mục duy nhất được phép phục vụ web
 ```
 
-Trong cPanel > Domains, đặt Document Root cho `20.ap.vn` tới `/home/TAIKHOAN/tn20-cpanel/public`. Chỉ thư mục public được mở qua web. Không trỏ domain vào thư mục gốc gói tải về; `.htaccess` ở thư mục gốc chủ động từ chối truy cập để tránh lộ cấu hình. Nếu hosting không cho document root ngoài public_html, nhờ đơn vị hosting cấu hình; không di chuyển app/config.php vào thư mục công khai. File PHP thường 0644, thư mục 0755; config.php nên 0600 nếu PHP cùng user. Không dùng 0777.
+Trong cPanel > Domains, đặt Document Root cho `hopdong.20.com.vn` tới `/home/TAIKHOAN/tn20-cpanel/public`. Chỉ thư mục public được mở qua web. Không trỏ domain vào thư mục gốc gói tải về; `.htaccess` ở thư mục gốc chủ động từ chối truy cập để tránh lộ cấu hình. Nếu hosting không cho document root ngoài public_html, nhờ đơn vị hosting cấu hình; không di chuyển app/config.php vào thư mục công khai. File PHP thường 0644, thư mục 0755; config.php nên 0600 nếu PHP cùng user. Không dùng 0777.
 
 ## 2. Tạo MySQL
 
@@ -31,7 +31,7 @@ Trong MySQL Database Wizard, tạo database và user riêng, gán quyền cho us
 
 Sao chép `app/config.example.php` thành `app/config.php`, sửa trực tiếp bằng File Manager:
 
-- `app_url`: `https://20.ap.vn`, không có dấu `/` cuối. Bản này triển khai ở gốc domain, chưa hỗ trợ cài vào đường dẫn con.
+- `app_url`: `https://hopdong.20.com.vn`, không có dấu `/` cuối. Bản này triển khai ở gốc domain, chưa hỗ trợ cài vào đường dẫn con.
 - `db`: hostname, port, name, user, password thật.
 - `setup_token`: chuỗi ngẫu nhiên tối thiểu 32 ký tự, dùng một lần. Có thể tạo bằng trình quản lý mật khẩu hoặc cPanel Terminal: `php -r 'echo bin2hex(random_bytes(32)), PHP_EOL;'`.
 - `r2`: thông tin bước dưới.
@@ -52,7 +52,7 @@ R2 Standard có hạn mức miễn phí hiện hành; vượt hạn mức vẫn 
 
 ## 4. Khởi tạo
 
-Vào `https://20.ap.vn/install.php` trên HTTPS. Nhập setup_token đã cấu hình và đặt ba mật khẩu khác nhau, mỗi mật khẩu 12–72 byte. Trình cài đặt tạo bảng và tài khoản; không tạo dữ liệu hợp đồng minh họa.
+Vào `https://hopdong.20.com.vn/install.php` trên HTTPS. Nhập setup_token đã cấu hình và đặt ba mật khẩu khác nhau, mỗi mật khẩu 12–72 byte. Trình cài đặt tạo bảng và tài khoản; không tạo dữ liệu hợp đồng minh họa.
 
 Sau khi thành công:
 

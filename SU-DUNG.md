@@ -47,7 +47,7 @@ Cây thời gian gom các mốc tự nhập cùng ngày ký, kế hoạch hoàn 
 
 1. Sao lưu MySQL và mã nguồn, giữ riêng app/config.php thật.
 2. Tải các file mới lên, không ghi đè cấu hình bằng config.example.php. Thư mục public vẫn là Document Root.
-3. Đăng nhập bằng quản trị viên, mở https://20.ap.vn/upgrade.php và bấm nâng cấp.
+3. Đăng nhập bằng quản trị viên, mở https://hopdong.20.com.vn/upgrade.php và bấm nâng cấp.
 4. Trình nâng cấp bổ sung các bảng ngân hàng/mốc thời gian, cột nhóm tài liệu và liên kết hợp đồng; chạy lại được nếu từng bước bị gián đoạn. Không chạy file ALTER 003 thủ công nhiều lần. MySQL DDL không rollback toàn bộ nên cần sao lưu trước.
 5. Xóa upgrade.php và purge cache CSS/JS. Kiểm tra một hợp đồng, một giao dịch ngân hàng và một mốc ngày giờ trước khi dùng thật.
 
